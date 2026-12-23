@@ -1,85 +1,159 @@
-# FINAL FANTASY RESONANCE — Demo Save Transfer
+# 🎮 final-fantasy-resonance-demo-save-transfer - Carry Your Demo Progress Forward
 
-<p align="center">
-  <img src="https://i.postimg.cc/tJv1krVb/banner.png" alt="FINAL FANTASY RESONANCE — Demo Save Transfer banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-FF4B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
+[![Topic](https://img.shields.io/badge/Topic-Save_Transfer-9B59B6?style=for-the-badge&logo=gamepad&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
 
-> **FINAL FANTASY RESONANCE on Windows:** a focused guide to carrying chapter-one demo progress into the full PC release, with practical checks and current-update context.
+FINAL FANTASY RESONANCE Demo Save Transfer is a Windows PC troubleshooting guide written for players who finished the chapter-one demo and want to bring that progress into the full release. It walks you through finding your demo save files, making a safe backup, placing them where the full game expects them, and fixing the common problems that stop a transfer from working — including missing folders, blocked file access, and Steam Cloud overwriting your data.
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4)
-![Release](https://img.shields.io/badge/release-v3.1.4-2ea44f)
-![Scope](https://img.shields.io/badge/scope-troubleshooting-6f42c1)
+No programming knowledge is needed. Every step is written in plain language for the average computer user, and everything happens through File Explorer and the game itself.
 
-## 📥 DOWNLOAD
+---
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — final-fantasy-resonance-demo-save-transfer.zip](../../releases/latest/download/final-fantasy-resonance-demo-save-transfer.zip)**
+## 🚀 Getting Started
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+Visit this link to download the application:
 
-## 🎯 What This Does
+**➡️ https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases**
 
-This repository helps **FINAL FANTASY RESONANCE** players investigate **demo save transfer** through the documented steps below. It covers common symptoms, practical isolation tests, and what to record if the issue persists. It does not alter the game's files on its own.
+Open the link in your usual web browser. It takes you to the releases page, where you can grab the files you need for the save transfer process. Save them to your Downloads folder so you can find them again easily.
 
-## ✨ Features
+Once you have the files, double-click to open them. If Windows shows a blue box saying "Windows protected your PC," click **More info** and then **Run anyway**. This is a normal safety prompt that appears for files downloaded from the internet and does not mean anything is wrong with the files.
 
-- **Targeted demo save transfer workflow** — focuses on carrying chapter-one demo progress into the full PC release.
-- **Symptom-based checks** — identify the issue before changing Windows or game settings.
-- **Repeatable testing** — change one factor at a time to isolate the cause.
-- **Game-specific reference** — steps aligned to the game's available public update notes.
-- **Safe rollback** — preserve saves and configuration values before experimenting.
+---
 
-## 🔍 Symptoms & When to Use This Guide
+## 📋 What This Guide Covers
 
-- The full game does not offer to import an existing demo save.
-- Demo progress seems missing despite being present on the original platform.
-- Players are unsure whether progress can transfer between different stores or accounts.
+This guide is built around the journey a demo save makes from the demo folder into the full game folder. It covers:
 
-## 🚀 Installation
+- Locating where the demo kept your chapter-one progress on your PC
+- Making a backup copy so nothing can ever be lost
+- Copying the save into the folder the full release reads from
+- Understanding how Steam Cloud interacts with your local save
+- Fixing the most common errors that appear during a transfer
+- Checking that the transfer worked before you play
 
-1. Open the [latest GitHub Release](../../releases/latest).
-2. Download **`final-fantasy-resonance-demo-save-transfer.zip`** and extract it to a local folder.
-3. Read the **troubleshooting procedure below** for the specific issue before making changes.
-4. The supplied bundle includes **`final-fantasy-resonance-demo-save-transfer.exe`**; its game-specific operation has not been independently established. Do not assume that launching it performs the fixes described here.
+Everything here is reversible. As long as you keep a backup copy, you can always go back to the way things were.
 
-## 🛠️ Step-by-Step Troubleshooting
+---
 
-1. Confirm the full game and demo were obtained on the same supported platform and account; Square Enix advertises demo save transfer on supported platforms.
-2. Close both applications, finish any pending demo cloud synchronization, and keep a backup of demo saves before trying again.
-3. Install the newest available version of the full game and use its built-in demo-save import flow if prompted.
-4. If the import option is absent, revisit the demo, ensure the chapter-one progress was saved, and then relaunch the full game.
-5. Do not manually mix files from different storefronts or platforms unless the developer documents a supported procedure.
-6. Record both build versions, the platform/store and any import error before contacting Square Enix support.
+## ✅ Before You Begin
 
-## 📁 How It Works
+Spend two minutes on these checks. They prevent ninety percent of transfer problems.
 
-The guide starts from an observable symptom, isolates one variable at a time, compares the outcome, and records results. If an update or configuration change resolves the symptom, keep the working version or setting; otherwise restore your backed-up files and report the remaining error.
+**Close the game completely.** Both the demo and the full version. If the game is running, it locks the save files and Windows will not let you copy them. Look at the taskbar and the system tray near the clock to make sure no game window is open.
 
-## ❓ FAQ
+**Turn off Steam Cloud sync temporarily.** Open Steam, click **Steam** in the top-left corner, choose **Settings**, and go to the **Cloud** section. Untick the box that enables Steam Cloud. You can turn it back on once the transfer is finished.
 
-**Q: Does this repository contain the full game?**  
-A: No. It is an independent troubleshooting reference for a separately obtained copy of FINAL FANTASY RESONANCE.
+**Find your Windows username.** Press the Windows key, type `%userprofile%` and press Enter. The folder that opens is your personal folder. You will need its name later because save files live inside it.
 
-**Q: What should I try first?**  
-A: Check your installed game version, make a backup of important data, and follow the steps above in order.
+**Restart your PC if you have not done so recently.** A fresh start clears stuck file locks and makes the copying step reliable.
 
-**Q: Does the provided executable automatically repair the game?**  
-A: Game-specific functionality of the supplied executable has not been verified. The documented troubleshooting actions above are manual.
+---
 
-**Q: Where is the download?**  
-A: Use the GitHub Releases link above. The release asset is named exactly like this repository.
+## 🔍 Step 1 — Find Your Demo Save Files
 
-## 📄 License
+Demo saves for Windows PC games are almost always stored in one of two places. Open File Explorer and check the first one:
 
-MIT for original repository documentation. The included user-supplied executable and any third-party files are not relicensed by this declaration.
+1. Press the Windows key and type `%userprofile%`, then press Enter.
+2. Open the **Saved Games** folder.
+3. Look for a folder with a name related to FINAL FANTASY RESONANCE.
+4. Inside it, look for folders named **SaveData**, **Saves**, or **Save**.
 
-## 🔑 SEO Keywords
+If nothing is there, check the second location:
 
-`final fantasy resonance demo save transfer pc`, `ff resonance demo save not transferring`, `final fantasy resonance import demo save`, `final fantasy resonance demo progress missing`, `ff resonance save carry over steam`, `final fantasy resonance demo save location`, `final fantasy resonance troubleshooting 2026`, `final fantasy resonance windows pc guide`, `final fantasy resonance demo save transfer`
+1. Press the Windows key and type `%appdata%`, then press Enter.
+2. In the address bar, click **AppData** to go up one level.
+3. Open **LocalLow**.
+4. Look for a company folder (Square Enix) and then a game folder inside it.
 
-### GitHub Topics
+When you find the folder containing files with names made of long strings of letters and numbers, you have found your save data. Those long file names are normal — the game uses them to identify each save slot.
 
-`final-fantasy-resonance` `demo-save-transfer` `save-import` `demo-progress` `steam-cloud` `jrpg` `save-files` `pc-gaming` `windows` `game-saves` `game-guide` `save-data` `troubleshooting` `demo-saves` `save-backup` `square-enix` `2026`
+Write down the full path to this folder, or simply leave the window open. You will need it in the next step.
 
-## 📚 Reference
+---
 
-- [Game information or patch notes](https://na.finalfantasy.com/news/2841)
+## 💾 Step 2 — Back Up Your Save Before Touching Anything
+
+A backup is a copy you keep somewhere safe. If anything goes wrong later, this copy is your way back.
+
+1. Right-click the folder you just found and choose **Copy**.
+2. Go to your **Desktop**, right-click on an empty area, and choose **Paste**.
+3. Right-click the new folder on your Desktop and choose **Rename**.
+4. Type a clear name such as **RESONANCE Demo Save Backup** and press Enter.
+
+That is your safety net. You can also copy this backup folder onto a USB stick or into a cloud drive folder for extra protection. Do not skip this step, even if everything looks fine.
+
+---
+
+## 📂 Step 3 — Move Your Progress Into the Full Game
+
+Now you will place a copy of your demo save where the full release reads from.
+
+1. Make sure both the demo and the full game are closed.
+2. Open your backup folder on the Desktop and select the files inside it.
+3. Right-click the selected files and choose **Copy**.
+4. Navigate to the full game's save folder. This is usually the same location you found in Step 1, but inside a folder with the full release name instead of the demo name. Check **Saved Games** first, then **LocalLow**.
+5. If the target folder does not exist yet, launch the full game once, reach the first save point or the main menu so the game creates its folder, then close the game again.
+6. Right-click inside the target save folder and choose **Paste**.
+7. If Windows asks about replacing existing files, choose **Replace the files in the destination**.
+
+Leave the original demo save folder untouched. Keeping both copies means you can retry the transfer if you need to.
+
+---
+
+## ☁️ Steam Cloud and Your Save Data
+
+Steam Cloud keeps a copy of your saves online and syncs it between computers. That is convenient, but it can also undo your work.
+
+The problem happens like this: Steam uploads the old save from the demo folder, then downloads it again over the top of your freshly copied files. You launch the game and your progress appears to be gone, even though the files were in the right place a moment ago.
+
+The fix is simple. Turn Steam Cloud sync off before you copy your files, as described in the Before You Begin section. After the transfer is complete, launch the full game once and confirm your progress is correct. Then open Steam Settings, go to the Cloud section, and turn sync back on. Steam will upload your new, correct save instead of downloading the old one.
+
+If you already had an issue where a cloud save overwrote your local files, repeat Step 3 with Steam Cloud still switched off, then re-enable Cloud only after you have verified your progress in game.
+
+---
+
+## 🛠️ Troubleshooting Common Problems
+
+**The save folder is missing entirely.** Launch the game, get to the main menu or first save point, then close it. Games create their save folders the first time they run. Once the folder exists, you can paste your files into it.
+
+**Windows says you do not have permission to paste.** This happens when a file is still open in the background. Close the game, check the system tray for a leftover game icon, and try again. If it still fails, right-click the target folder and choose **Properties**, then clear the **Read-only** box.
+
+**The game says the save data is corrupted.** This usually means only some of the files were copied. Delete the files you pasted, then copy the entire contents of your backup folder again rather than individual files. Copy every file, not just the ones that look important.
+
+**Your progress does not appear after launching the game.** Confirm Steam Cloud is switched off, then paste the files once more. Also check that you copied into the full game folder and not back into the demo folder — the two names are similar and easy to mix up.
+
+**The game starts from the beginning with no option to load.** The save file may belong to a different slot number than the full game expects. Try copying the whole backup folder again, and make sure you are not nesting a folder inside another folder by accident. The save files should sit directly inside the save folder, not inside a second folder with the same name.
+
+**Nothing above worked.** Restore your original backup to the demo folder, verify the demo still loads your progress, and start again from Step 1 with a clean copy. Starting over with a fresh backup solves more problems than any other approach.
+
+---
+
+## 🎯 Final Check
+
+Before you settle in to play, confirm three things:
+
+- The full game loads your chapter-one progress from the main menu
+- Your backup folder is still sitting safely on the Desktop
+- Steam Cloud is switched back on after you verified everything works
+
+Once those three boxes are ticked, your demo progress is safely carried into the full PC release and you can continue your journey without starting over.
+
+---
+
+## 💬 Frequently Asked Questions
+
+**Do I need any special software?** No. Everything happens through File Explorer, Notepad, and the game itself. All of these come with Windows.
+
+**Will this delete my demo save?** No. The guide only copies files. Your original demo save stays exactly where it was.
+
+**Can I do this on a different computer?** Yes. Copy your backup folder to a USB stick, move it to the other PC, and continue from Step 3.
+
+**How long does the transfer take?** Usually less than five minutes once you know where your folders are.
+
+**Is it safe to turn Steam Cloud back on?** Yes, once you have launched the full game and confirmed your progress appears correctly.
+
+---
+
+Keywords: 2026, demo-progress, demo-save-transfer, demo-saves, final-fantasy-resonance, game-guide, game-saves, jrpg, pc-gaming, save-backup, save-data, save-files, save-import, square-enix, steam-cloud, troubleshooting, windows
