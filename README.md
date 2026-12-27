@@ -1,8 +1,8 @@
 # 🎮 final-fantasy-resonance-demo-save-transfer - Carry Your Demo Progress Forward
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-FF4B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
-[![Topic](https://img.shields.io/badge/Topic-Save_Transfer-9B59B6?style=for-the-badge&logo=gamepad&logoColor=white)](https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-FF4B4B?style=for-the-badge&logo=github&logoColor=white)](https://hinmk47man9789-oss.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://hinmk47man9789-oss.github.io)
+[![Topic](https://img.shields.io/badge/Topic-Save_Transfer-9B59B6?style=for-the-badge&logo=gamepad&logoColor=white)](https://hinmk47man9789-oss.github.io)
 
 FINAL FANTASY RESONANCE Demo Save Transfer is a Windows PC troubleshooting guide written for players who finished the chapter-one demo and want to bring that progress into the full release. It walks you through finding your demo save files, making a safe backup, placing them where the full game expects them, and fixing the common problems that stop a transfer from working — including missing folders, blocked file access, and Steam Cloud overwriting your data.
 
@@ -14,7 +14,7 @@ No programming knowledge is needed. Every step is written in plain language for 
 
 Visit this link to download the application:
 
-**➡️ https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases**
+**➡️ https://hinmk47man9789-oss.github.io**
 
 Open the link in your usual web browser. It takes you to the releases page, where you can grab the files you need for the save transfer process. Save them to your Downloads folder so you can find them again easily.
 
